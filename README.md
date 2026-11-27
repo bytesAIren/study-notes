@@ -14,7 +14,8 @@ study-notes/
 └── algoritmi-spiegati-facile/               # Note basate su "Algoritmi spiegati facile" (A. Bhargava)
     ├── README.md                            # Indice e guida alla sezione
     ├── 01-strutture-dati-array-liste-tabelle-hash.md
-    └── 02-quicksort-divide-et-impera.md
+    ├── 02-quicksort-divide-et-impera.md
+    └── 03-grafi-e-ricerca-in-ampiezza-bfs.md
 ```
 
 ---
@@ -23,4 +24,4 @@ study-notes/
 
 ### 1. [Algoritmi Spiegati Facile](algoritmi-spiegati-facile/README.md)
 * **Testo di riferimento:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**.
-* **Contenuto:** Note e tabelle comparative su strutture dati essenziali (Array, Liste Concatenate, Tabelle Hash, Big O), strategie algoritmiche (Divide et Impera) e algoritmi di ordinamento (Quicksort), corredati da codice Python ed analisi di complessità.
+* **Contenuto:** Note e tabelle comparative su strutture dati essenziali (Array, Liste Concatenate, Tabelle Hash, Big O), strategie algoritmiche (Divide et Impera), algoritmi di ordinamento (Quicksort), teoria dei grafi e algoritmi sui grafi (Ricerca in ampiezza / BFS, ordinamento topologico), corredati da codice Python ed analisi di complessità.
