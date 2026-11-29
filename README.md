@@ -23,5 +23,4 @@ study-notes/
 ## 📖 Sezioni Disponibili
 
 ### 1. [Algoritmi Spiegati Facile](algoritmi-spiegati-facile/README.md)
-* **Testo di riferimento:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**.
-* **Contenuto:** Note e tabelle comparative su strutture dati essenziali (Array, Liste Concatenate, Tabelle Hash, Big O), strategie algoritmiche (Divide et Impera), algoritmi di ordinamento (Quicksort), teoria dei grafi e algoritmi sui grafi (Ricerca in ampiezza / BFS, ordinamento topologico), corredati da codice Python ed analisi di complessità.
+* **Testo di riferimento:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava** @egonSchiele here.
