@@ -23,4 +23,4 @@ study-notes/
 ## 📖 Sezioni Disponibili
 
 ### 1. [Algoritmi Spiegati Facile](algoritmi-spiegati-facile/README.md)
-* **Testo di riferimento:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava** @egonSchiele here.
+* **Queste note sono rielaborazioni personali basate sul libro:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**  [@egonSchiele](https://github.com/egonSchiele).
