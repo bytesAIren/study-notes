@@ -23,6 +23,7 @@ nn-titolo-esplicativo.md
 | [02-quicksort-divide-et-impera.md](02-quicksort-divide-et-impera.md) | **Quicksort e Paradigma Divide et Impera**<br>• Caso base e caso ricorsivo<br>• Meccanismo di partizionamento e scelta del pivot randomico<br>• Analisi della complessità asintotica ($O(n \log n)$ medio vs $O(n^2)$ peggiore)<br>• Costante moltiplicativa $c$ vs Merge Sort ed esecuzione passo-passo in Python | Capitolo 4 |
 | [03-grafi-e-ricerca-in-ampiezza-bfs.md](03-grafi-e-ricerca-in-ampiezza-bfs.md) | **Grafi e Ricerca in Ampiezza (BFS)**<br>• Teoria dei grafi (nodi, archi, orientati/non orientati, alberi)<br>• Funzionamento della Breadth-First Search a livelli con coda FIFO (`deque`) e insieme dei visitati (`set`)<br>• Complessità temporale $O(V + E)$ e spaziale $O(V)$<br>• Ordinamento topologico per grafi di dipendenze ed esercizi svolti in Python | Capitolo 6 |
 | [04-cheatsheet-algoritmo-di-dijkstra.md](04-cheatsheet-algoritmo-di-dijkstra.md) | **Algoritmo di Dijkstra**<br>• esempi svolti passo-passo<br>• Analisi di pro, contro e limiti<br>• Implementazioni complete in Python<br> | Capitolo 7 |
+| [05-algoritmi-greedy-e-problemi-np-completi.md](05-algoritmi-greedy-e-problemi-np-completi.md) | **Algoritmi Greedy e Problemi NP-Completi**<br>• Strategia avida: ottimo locale vs ottimo globale<br>• Algoritmi di approssimazione (es. copertura insiemi)<br>• Riconoscimento e caratteristiche dei problemi NP-completi<br>• Implementazioni in Python | Capitolo 8 |
 
 
 ---

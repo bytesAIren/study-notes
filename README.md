@@ -15,7 +15,9 @@ study-notes/
     ├── README.md                            # Indice e guida alla sezione
     ├── 01-strutture-dati-array-liste-tabelle-hash.md
     ├── 02-quicksort-divide-et-impera.md
-    └── 03-grafi-e-ricerca-in-ampiezza-bfs.md
+    ├── 03-grafi-e-ricerca-in-ampiezza-bfs.md
+    ├── 04-cheatsheet-algoritmo-di-dijkstra.md
+    └── 05-algoritmi-greedy-e-problemi-np-completi.md
 ```
 
 ---
