@@ -11,13 +11,17 @@ Ogni percorso di studio o testo di riferimento dispone di una propria cartella t
 ```text
 study-notes/
 ├── README.md                                # Panoramica generale della repository
-└── algoritmi-spiegati-facile/               # Note basate su "Algoritmi spiegati facile" (A. Bhargava)
+├── algoritmi-spiegati-facile/               # Note basate su "Algoritmi spiegati facile" (A. Bhargava)
+│   ├── README.md                            # Indice e guida alla sezione
+│   ├── 01-strutture-dati-array-liste-tabelle-hash.md
+│   ├── 02-quicksort-divide-et-impera.md
+│   ├── 03-grafi-e-ricerca-in-ampiezza-bfs.md
+│   ├── 04-cheatsheet-algoritmo-di-dijkstra.md
+│   ├── 05-algoritmi-greedy-e-problemi-np-completi.md
+│   └── 06-programmazione-dinamica.md
+└── CODE-the-secret-language/                # Note basate su "CODE" (C. Petzold)
     ├── README.md                            # Indice e guida alla sezione
-    ├── 01-strutture-dati-array-liste-tabelle-hash.md
-    ├── 02-quicksort-divide-et-impera.md
-    ├── 03-grafi-e-ricerca-in-ampiezza-bfs.md
-    ├── 04-cheatsheet-algoritmo-di-dijkstra.md
-    └── 05-algoritmi-greedy-e-problemi-np-completi.md
+    └── guida_rapida_alle_porte_logiche_logic_gates.md
 ```
 
 ---
@@ -26,3 +30,7 @@ study-notes/
 
 ### 1. [Algoritmi Spiegati Facile](algoritmi-spiegati-facile/README.md)
 * **Queste note sono rielaborazioni personali basate sul libro:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**  [@egonSchiele](https://github.com/egonSchiele).
+
+### 2. [CODE: The Secret Language](CODE-the-secret-language/README.md)
+* **Testo di riferimento:** *"CODE: The Hidden Language of Computer Hardware and Software"* di **Charles Petzold**.
+* **Contenuto:** Guide pratiche sull'elettronica digitale e sulle porte logiche fondamentali (`NOT`, `AND`, `OR`, `NAND`, `NOR`, `XOR`, `XNOR`), applicazioni in cybersecurity e risorse per la prototipazione.
