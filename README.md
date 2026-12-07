@@ -30,8 +30,8 @@ study-notes/
 ## 📖 Sezioni Disponibili
 
 ### 1. [Algoritmi Spiegati Facile](algoritmi-spiegati-facile/README.md)
-* **Queste note sono rielaborazioni personali basate sul libro:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**  [@egonSchiele](https://github.com/egonSchiele).
+* **Rielaborazioni personali basate sul libro:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**  [@egonSchiele](https://github.com/egonSchiele).
 
 ### 2. [CODE: The Secret Language](CODE-the-secret-language/README.md)
-* **Testo di riferimento:** *"CODE: The Hidden Language of Computer Hardware and Software"* di **Charles Petzold**.
+* **Rielaborazioni personali basate sul libro** *CODE: The Hidden Language of Computer Hardware and Software* di **Charles Petzold** — [Sito ufficiale dell'autore](https://www.charlespetzold.com/)
 * **Contenuto:** Guide pratiche sull'elettronica digitale e sulle porte logiche fondamentali (`NOT`, `AND`, `OR`, `NAND`, `NOR`, `XOR`, `XNOR`), applicazioni in cybersecurity e risorse per la prototipazione.
