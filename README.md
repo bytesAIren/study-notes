@@ -18,7 +18,8 @@ study-notes/
 │   ├── 03-grafi-e-ricerca-in-ampiezza-bfs.md
 │   ├── 04-cheatsheet-algoritmo-di-dijkstra.md
 │   ├── 05-algoritmi-greedy-e-problemi-np-completi.md
-│   └── 06-programmazione-dinamica.md
+│   ├── 06-programmazione-dinamica.md
+│   └── 07-k-nearest-neighbors-knn.md
 └── CODE-the-secret-language/                # Note basate su "CODE" (C. Petzold)
     ├── README.md                            # Indice e guida alla sezione
     └── guida_rapida_alle_porte_logiche_logic_gates.md

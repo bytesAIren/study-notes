@@ -25,6 +25,7 @@ nn-titolo-esplicativo.md
 | [04-cheatsheet-algoritmo-di-dijkstra.md](04-cheatsheet-algoritmo-di-dijkstra.md) | **Algoritmo di Dijkstra**<br>• esempi svolti passo-passo<br>• Analisi di pro, contro e limiti<br>• Implementazioni complete in Python<br> | Capitolo 7 |
 | [05-algoritmi-greedy-e-problemi-np-completi.md](05-algoritmi-greedy-e-problemi-np-completi.md) | **Algoritmi Greedy e Problemi NP-Completi**<br>• Strategia avida: ottimo locale vs ottimo globale<br>• Algoritmi di approssimazione (es. copertura insiemi)<br>• Riconoscimento e caratteristiche dei problemi NP-completi<br>• Implementazioni in Python | Capitolo 8 |
 | [06-programmazione-dinamica.md](06-programmazione-dinamica.md) | **Programmazione Dinamica (Dynamic Programming)**<br>• Logica delle griglie e sottoproblemi indipendenti<br>• Confronto operativo Greedy vs DP (3 test pratici)<br>• Problema dello Zaino 0/1 (Itinerario di Londra) con codice Python<br>• Confronto stringhe: Longest Common Substring vs Longest Common Subsequence | Capitolo 9 |
+| [07-k-nearest-neighbors-knn.md](07-k-nearest-neighbors-knn.md) | **K-Nearest Neighbors (kNN)**<br>• Classificazione vs Regressione e Feature Extraction<br>• Distanza Euclidea, Similarità del Coseno e scelta di $k$<br>• Esempi svolti (Netflix, Panificio), casi d'uso, limiti e codice Python | Capitolo 10 |
 
 
 ---
