@@ -14,7 +14,6 @@ Ogni percorso di studio o testo di riferimento dispone di una propria cartella t
 
 ### 1. [CODE: The Secret Language](CODE-the-secret-language/README.md)
 * **Rielaborazioni personali basate sul libro** *CODE: The Hidden Language of Computer Hardware and Software* di **Charles Petzold** — [Sito ufficiale dell'autore](https://www.charlespetzold.com/)
-* **Contenuto:** Guide pratiche sull'elettronica digitale e sulle porte logiche fondamentali (`NOT`, `AND`, `OR`, `NAND`, `NOR`, `XOR`, `XNOR`), applicazioni in cybersecurity e risorse per la prototipazione.
 
 ### 2. [Algoritmi Spiegati Facile](algoritmi-spiegati-facile/README.md)
 * **Rielaborazioni personali basate sul libro:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**  [@egonSchiele](https://github.com/egonSchiele).
