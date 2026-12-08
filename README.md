@@ -19,3 +19,5 @@ Ogni percorso di studio o testo di riferimento dispone di una propria cartella t
 ### 2. [Algoritmi Spiegati Facile](algoritmi-spiegati-facile/README.md)
 * **Rielaborazioni personali basate sul libro:** *"Algoritmi spiegati facile: Una guida illustrata per programmatori e curiosi"* (*Grokking Algorithms*) di **Aditya Y. Bhargava**  [@egonSchiele](https://github.com/egonSchiele).
 
+### 3. [How Software Works](how-software-works/)
+* **Rielaborazioni personali basate sul libro:** *How Software Works: The Magic Behind Encryption, CGI, Search Engines, and Other Everyday Technologies* di **V. Anton Spraul** — [Sito ufficiale dell'autore](https://www.vantonspraul.com/) | [Scheda No Starch Press](https://nostarch.com/howsoftwareworks)
