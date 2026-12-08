@@ -4,17 +4,6 @@ Questa cartella raccoglie le note, gli schemi concettuali e i cheatsheet realizz
 
 ---
 
-## 🧭 Convenzione di Nomenclatura
-
-I file sono organizzati e numerati progressivamente secondo lo standard:
-```text
-nn-titolo-esplicativo.md
-```
-* `nn`: indice numerico a due cifre (`01`, `02`, `03`, ...) che riflette l'ordine logico di studio e progressione dei temi affrontati nel testo.
-* `titolo-esplicativo`: sintesi descrittiva in minuscolo con parole separate da trattini (`kebab-case`).
-
----
-
 ## 📑 Indice dei Contenuti
 
 | File | Argomenti Principali | Riferimento Libro |
