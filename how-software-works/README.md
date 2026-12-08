@@ -1,19 +1,8 @@
 # ⚙️ How Software Works - Note di Studio
 
-Questa cartella raccoglie le note, gli schemi concettuali e i cheatsheet realizzati durante lo studio del libro **"How Software Works: The Magic Behind Encryption, CGI, Search Engines, and Other Everyday Technologies"** di **V. Anton Spraul** — [Sito ufficiale dell'autore](https://www.vantonspraul.com/) | [Scheda No Starch Press](https://nostarch.com/howsoftwareworks).
+Questa cartella raccoglie le note, gli schemi concettuali e i cheatsheet realizzati durante lo studio del libro **"How Software Works: The Magic Behind Encryption, CGI, Search Engines, and Other Everyday Technologies"** di **V. Anton Spraul**
 
 *(Nota: sono stati selezionati e sintetizzati esclusivamente i capitoli che introducono concetti architetturali non già coperti nelle altre sezioni della repository).*
-
----
-
-## 🧭 Convenzione di Nomenclatura
-
-I file sono organizzati e numerati progressivamente secondo lo standard:
-```text
-nn-titolo-esplicativo.md
-```
-* `nn`: indice numerico a due cifre (`01`, `02`, `03`, ...) che riflette l'ordine logico di studio e progressione dei temi affrontati nel testo.
-* `titolo-esplicativo`: sintesi descrittiva in minuscolo con parole separate da trattini (`kebab-case`).
 
 ---
 
