@@ -1,4 +1,4 @@
-# 📓 Note di Studio (Study Notes)
+# 📓 Note di Studio
 
 Repository personale dedicato alla raccolta, organizzazione e consultazione rapida di appunti, sintesi tecniche e cheatsheet redatti durante lo studio di libri, corsi e argomenti di Computer Science e sviluppo software.
 
